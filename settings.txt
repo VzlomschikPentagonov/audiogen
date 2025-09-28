@@ -1,0 +1,5 @@
+Path: ./audio/
+Name: lcm512
+Length: 4
+Sample rate: 44100
+Bit depth: 16
